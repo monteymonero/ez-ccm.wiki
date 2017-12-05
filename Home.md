@@ -86,6 +86,9 @@ XMRIG:
 *NOTE*
 copy xmrig to usr/bin
 check config.json located in /xmrig/src for correct info
+add Port for API
+add API key
+add API Worker ID
 copy config.json to /usr/bin
 
 ### Articles to incorporate:
