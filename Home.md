@@ -47,17 +47,18 @@ Cubic is an acronym for a GUI application to create a customized bootable Ubuntu
 * `vm.vfs_cache_pressure=50`
 
 **Create User:**
-* ` 1. adduser ccminer`
-* ` 2. usermod -aG sudo ccminer`
-* ` 2. Add to sudo _(edit /etc/sudoers with visudo)_`
+* `adduser ccminer`
+* `usermod -aG sudo ccminer`
+* `Add to sudo _(edit /etc/sudoers with visudo)_`
             
-         Enable Auto-login
-         Create File: nano /etc/lightdm/lightdm.conf.d/60-lightdm-gtk-greeter.conf
-         Insert Following into file:
-         [SeatDefaults]
-         greeter-session=lightdm-gtk-greeter
-         autologin-user=ccminer 
-         autologin-user-timeout=0
+**Enable Auto-login for New User:**
+Create File:
+`nano /etc/lightdm/lightdm.conf.d/60-lightdm-gtk-greeter.conf`
+Insert Following into file:
+`[SeatDefaults]`
+`greeter-session=lightdm-gtk-greeter`
+`autologin-user=ccminer `
+`autologin-user-timeout=0`
 
 ### Articles to incorporate:
 **GUI Issues:** https://wiki.ubuntu.com/X/NonGraphicalBoot
