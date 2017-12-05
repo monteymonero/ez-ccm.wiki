@@ -40,13 +40,16 @@ Cubic is an acronym for a GUI application to create a customized bootable Ubuntu
     sudo apt-get update
     sudo apt-get install gcc-7 g++-7
 ### Things to adjust:
-        vm.swapiness=10
-        vm.nr_hugepages=512
-        vm.vfs_cache_pressure=50
-        create user 
-            adduser ccminer
-            usermod -aG sudo ccminer
-            Edit /etc/sudoers with visudo
+
+**Linux Kernel:**
+* `vm.swapiness=10`
+* `vm.nr_hugepages=512`
+* `vm.vfs_cache_pressure=50`
+
+**Create User:**
+* ` 1. adduser ccminer`
+* ` 2. usermod -aG sudo ccminer`
+* ` 2. Add to sudo _(edit /etc/sudoers with visudo)_`
             
          Enable Auto-login
          Create File: nano /etc/lightdm/lightdm.conf.d/60-lightdm-gtk-greeter.conf
@@ -58,6 +61,10 @@ Cubic is an acronym for a GUI application to create a customized bootable Ubuntu
 
 ### Articles to incorporate:
 **GUI Issues:** https://wiki.ubuntu.com/X/NonGraphicalBoot
+
+### Locations:
+**Add Wallpapers: **/usr/share/backgrounds
+
 
 
             
