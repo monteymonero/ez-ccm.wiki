@@ -56,5 +56,9 @@ Cubic is an acronym for a GUI application to create a customized bootable Ubuntu
          autologin-user=ccminer 
          autologin-user-timeout=0
 
+###Article to incorporate:
+
+##GUI Issues: https://wiki.ubuntu.com/X/NonGraphicalBoot
+
             
             
