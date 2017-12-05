@@ -25,7 +25,7 @@ If you find an issue, I would appriciate you letting me know via email monteymon
 Cubic is an acronym for a GUI application to create a customized bootable Ubuntu Live CD (ISO) image. **C**ustom **Ub**untu **I**SO **C**reator.
 
 
- ### Things to install:
+### Things to install:
         htop
         nmon
         screen
@@ -56,9 +56,9 @@ Cubic is an acronym for a GUI application to create a customized bootable Ubuntu
          autologin-user=ccminer 
          autologin-user-timeout=0
 
-###Article to incorporate:
+### Articles to incorporate:
+**GUI Issues:** https://wiki.ubuntu.com/X/NonGraphicalBoot
 
-##GUI Issues: https://wiki.ubuntu.com/X/NonGraphicalBoot
 
             
             
