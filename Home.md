@@ -75,15 +75,19 @@ XMRIG:
 **Install XMRIG:**
 
 * sudo apt-get install git build-essential cmake libuv1-dev libmicrohttpd-dev
-* git clone https://github.com/xmrig/xmrig.git
-* cd xmrig
+* `git clone https://github.com/xmrig/xmrig.git`
+* `cd xmrig`
+* Look at `/src/donate.h`
 * mkdir build
 * cd build
 * cmake .. -DCMAKE_C_COMPILER=gcc-7 -DCMAKE_CXX_COMPILER=g++-7
 * make
 
 *NOTE*
-Look at `/src/donate.h`
+copy xmrig to usr/bin
+check config.json located in /xmrig/src for correct info
+copy config.json to /usr/bin
+
 ### Articles to incorporate:
 **GUI Issues:** https://wiki.ubuntu.com/X/NonGraphicalBoot
 
